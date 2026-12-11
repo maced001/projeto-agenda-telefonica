@@ -1,4 +1,43 @@
-bin/
-obj/
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug*/
+[Rr]elease*/
+
+# Visual Studio / Visual Studio Code
 .vs/
+.vscode/
+*.suo
 *.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio generated files
+*.VC.db
+*.VC.VC.opendb
+TestResults/
+artifacts/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+
+# ASP.NET / configuration
+appsettings.*.json
+!appsettings.json
+!appsettings.*.Example.json
+!appsettings.*.example.json
+
+# Logs and coverage
+*.log
+logs/
+coverage/
+*.coverage
+*.coveragexml
+
+# OS files
+[Dd]esktop.ini
+Thumbs.db
+.DS_Store
